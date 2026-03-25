@@ -1,0 +1,19 @@
+{
+    "name": "💰 钱包刺客",
+    "short_name": "钱包刺客",
+    "description": "记录你在不同店铺充值的会员卡，再也不怕忘记余额",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#F8FAFC",
+    "theme_color": "#7DD3FC",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["lifestyle", "utilities"]
+}
